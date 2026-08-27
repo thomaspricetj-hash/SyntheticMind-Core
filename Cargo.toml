@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/master_tree_core",
+    "crates/delta_engine",
+    "crates/branch_manager",
+    "crates/collapse_engine",
+    "crates/tree_storage",
+    "crates/gpu_backend",
+    "crates/kernel_state",
+    "crates/syntheticmind_adapter",
+    "crates/common"
+]
+
+resolver = "2"
+

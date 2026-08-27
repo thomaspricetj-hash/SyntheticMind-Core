@@ -1,0 +1,10 @@
+[package]
+name = "delta_engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../common" }
+master_tree_core = { path = "../master_tree_core" }
+serde = { version = "1.0", features = ["derive"] }
+parking_lot = "0.12"

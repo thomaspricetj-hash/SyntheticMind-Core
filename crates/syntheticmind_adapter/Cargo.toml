@@ -1,0 +1,13 @@
+[package]
+name = "syntheticmind_adapter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../common" }
+master_tree_core = { path = "../master_tree_core" }
+delta_engine = { path = "../delta_engine" }
+branch_manager = { path = "../branch_manager" }
+collapse_engine = { path = "../collapse_engine" }
+serde = { version = "1.0", features = ["derive"] }
+parking_lot = "0.12"
